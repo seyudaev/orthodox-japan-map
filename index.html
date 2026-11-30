@@ -67,6 +67,14 @@
     padding:6px 9px;font-size:12.2px;cursor:pointer;font-family:inherit;color:var(--ink)
   }
   .mapctrl .fitbtn:hover{border-color:var(--gold);background:#faf5e9}
+  .sidebtn-wrap{margin-top:8px}
+  .sidebtn{
+    display:flex;align-items:center;gap:7px;background:rgba(255,253,247,.97);border:1px solid var(--line);
+    border-top:3px solid var(--red);border-radius:9px;padding:7px 12px;font-family:inherit;font-size:12.4px;
+    color:var(--ink);cursor:pointer;box-shadow:0 2px 8px rgba(30,20,5,.15)
+  }
+  .sidebtn:hover{color:var(--red)}
+  @media (min-width:821px){ body.side-off aside{display:none} }
   .seg{display:none;border:1px solid rgba(255,255,255,.25);border-radius:9px;overflow:hidden;margin-left:0}
   .seg button{background:transparent;color:#d9cdb6;border:0;padding:8px 16px;font-size:13.5px;cursor:pointer;font-family:inherit}
   .seg button.on{background:var(--gold);color:#241f16;font-weight:600}
@@ -157,9 +165,11 @@
     box-shadow:0 2px 9px rgba(60,45,20,.06)
   }
   .rday header{
-    background:var(--soft);padding:12px 16px;display:flex;gap:12px;align-items:center;
-    border-bottom:1px solid var(--line);background-image:none
+    background:#2b2419;padding:12px 16px;display:flex;gap:12px;align-items:center;
+    border-bottom:3px solid var(--red);background-image:none
   }
+  .rday header h3{color:#f3ecdc}
+  .rday header .rcity{color:#b8a884}
   .rnum{
     font-family:'Noto Serif',Georgia,serif;background:var(--red);color:#fff;border-radius:9px;
     padding:7px 11px;font-size:13px;white-space:nowrap;box-shadow:0 0 0 3px rgba(199,62,46,.18)
@@ -256,6 +266,7 @@
     .vtabs{flex:1 1 auto}
     .vtab{flex:1;padding:8px 10px}
     .mapctrl .mhead{font-size:12px;padding:7px 11px}
+    .sidebtn-wrap{display:none}
     .wrap{flex-direction:column}
     .seg{display:inline-flex}
     aside{width:100%;min-width:0;flex:1 1 auto;max-height:none;border-right:0;border-bottom:1px solid var(--line)}
@@ -286,6 +297,9 @@
     body.detail-view #detail{display:block;overflow:visible}
     .dbar{display:none}
     .rday{box-shadow:none;break-inside:avoid}
+    .rday header{background:#efe6cf!important;border-bottom:1px solid var(--line)!important}
+    .rday header h3{color:var(--ink)!important}
+    .rday header .rcity{color:var(--muted)!important}
   }
 </style>
 </head>
@@ -458,6 +472,25 @@ map.on('click', function(){
   if(mc && mc.classList.contains('open')) mc.classList.remove('open');
 });
 
+/* ---------- список на десктопе: скрыт по умолчанию, раскрывается кнопкой ---------- */
+let sideOffDesktop = true;
+function applySide(){
+  document.body.classList.toggle('side-off', sideOffDesktop);
+  setTimeout(()=>map.invalidateSize(), 80);
+}
+const sideCtrl = L.control({position:'topleft'});
+sideCtrl.onAdd = function(){
+  const d = L.DomUtil.create('div','sidebtn-wrap leaflet-control');
+  d.innerHTML = '<button class="sidebtn" type="button" title="Показать или скрыть список">☰ Список</button>';
+  L.DomEvent.disableClickPropagation(d);
+  return d;
+};
+sideCtrl.addTo(map);
+document.querySelector('.sidebtn').addEventListener('click', function(){
+  sideOffDesktop = !sideOffDesktop;
+  applySide();
+});
+
 function updateCounter(){
   const n = DATA.filter(d=>visible[gOf(d)]).length;
   document.getElementById('counter').textContent = n + " из " + DATA.length + " объектов";
@@ -598,12 +631,19 @@ document.addEventListener('keydown', e=>{
 
 /* ---------- переключение вкладок ---------- */
 function showView(v){
+  if(document.body.classList.contains('detail-view')){
+    document.body.classList.remove('detail-view');
+    if(hashIndex() !== null) location.hash = '#';
+  }
   document.body.classList.toggle('view-route', v==='route');
   document.querySelectorAll('.vtab').forEach(b=>b.classList.toggle('on', b.dataset.v===v));
   if(v==='map') setTimeout(()=>map.invalidateSize(), 90);
 }
 document.querySelectorAll('.vtab').forEach(b=>{
-  b.addEventListener('click', ()=>showView(b.dataset.v));
+  b.addEventListener('click', ()=>{
+    if(hashIndex() !== null) location.hash = '#';
+    showView(b.dataset.v);
+  });
 });
 
 /* ---------- мобильный режим Карта/Список ---------- */
@@ -620,10 +660,13 @@ document.querySelectorAll('#seg button').forEach(b=>{
   b.addEventListener('click', ()=>setMode(b.dataset.m));
 });
 function syncMode(){
-  if(mqMobile.matches){ setMode(mode); }
+  if(mqMobile.matches){
+    setMode(mode);
+    document.body.classList.remove('side-off');
+  }
   else {
     document.body.classList.remove('m-map','m-list');
-    map.invalidateSize();
+    applySide();
   }
 }
 mqMobile.addEventListener ? mqMobile.addEventListener('change', syncMode) : mqMobile.addListener(syncMode);
