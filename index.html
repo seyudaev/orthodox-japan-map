@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Православная Япония — карта и маршрут</title>
+<title>Карта и маршрут — Япония</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -33,13 +33,6 @@
       radial-gradient(circle at 100% 100%, transparent 62%, rgba(243,236,220,.05) 63% 68%, transparent 69%);
     background-size:26px 15px;
   }
-  .brand{display:flex;align-items:center;gap:11px;min-width:0}
-  .hinomaru{
-    flex:0 0 auto;width:24px;height:24px;border-radius:50%;
-    background:var(--red);box-shadow:0 0 0 3px rgba(199,62,46,.28)
-  }
-  .brand h1{font-size:17.5px;margin:0;font-weight:600;letter-spacing:.2px;white-space:nowrap}
-  .brand .jp{font-size:10.5px;color:#b3a78d;letter-spacing:.22em;margin-top:2px}
   .sub{font-size:12px;color:#b3a78d}
   .vtabs{display:flex;gap:2px;background:rgba(255,255,255,.09);padding:3px;border-radius:10px}
   .vtab{
@@ -48,12 +41,22 @@
   }
   .vtab:hover{color:#fff}
   .vtab.on{background:var(--red);color:#fff;font-weight:600}
-  .tools{margin-left:auto;display:flex;gap:7px}
-  .tools button{
-    background:rgba(255,255,255,.06);color:#e9dfc9;border:1px solid rgba(255,255,255,.22);
-    border-radius:8px;padding:6px 12px;font-size:12.3px;cursor:pointer;font-family:inherit
+  .tblbtn{
+    margin-top:9px;width:100%;border:1px solid var(--line);background:#fff;border-radius:9px;
+    padding:8px 10px;font-size:12.5px;cursor:pointer;font-family:inherit;color:var(--ink)
   }
-  .tools button:hover{background:rgba(255,255,255,.14)}
+  .tblbtn:hover{border-color:var(--gold);background:#faf5e9}
+  .mapctrl{
+    background:rgba(255,253,247,.97);border:1px solid var(--line);border-top:3px solid var(--red);
+    border-radius:10px;padding:9px;box-shadow:0 2px 10px rgba(30,20,5,.16);min-width:178px
+  }
+  .mapctrl .mtitle{font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:#9a7b40;margin:1px 2px 7px}
+  .mapctrl .chip{margin:0 0 6px}
+  .mapctrl .fitbtn{
+    margin-top:2px;width:100%;border:1px solid var(--line);background:#fff;border-radius:8px;
+    padding:6px 9px;font-size:12.2px;cursor:pointer;font-family:inherit;color:var(--ink)
+  }
+  .mapctrl .fitbtn:hover{border-color:var(--gold);background:#faf5e9}
   .seg{display:none;border:1px solid rgba(255,255,255,.25);border-radius:9px;overflow:hidden;margin-left:0}
   .seg button{background:transparent;color:#d9cdb6;border:0;padding:8px 16px;font-size:13.5px;cursor:pointer;font-family:inherit}
   .seg button.on{background:var(--gold);color:#241f16;font-weight:600}
@@ -186,12 +189,10 @@
   /* ---------- мобильная версия ---------- */
   @media (max-width:820px){
     header{padding:9px 11px;gap:9px}
-    .brand h1{font-size:15px}
-    .brand .jp{display:none}
     .sub{display:none}
-    .vtabs{order:5;flex:1 1 auto}
+    .vtabs{flex:1 1 auto}
     .vtab{flex:1;padding:8px 10px}
-    .tools{margin-left:auto}
+    .mapctrl{min-width:150px}
     .wrap{flex-direction:column}
     .seg{display:inline-flex}
     aside{width:100%;min-width:0;flex:1 1 auto;max-height:none;border-right:0;border-bottom:1px solid var(--line)}
@@ -225,26 +226,14 @@
 </head>
 <body>
 <header>
-  <div class="brand">
-    <span class="hinomaru"></span>
-    <div>
-      <h1>Православная Япония</h1>
-      <div class="jp">日本のハリストス正教会 · карта и маршрут</div>
-    </div>
-  </div>
-  <span class="sub" id="counter"></span>
   <div class="vtabs" id="vtabs">
     <button type="button" class="vtab on" data-v="map">Карта</button>
     <button type="button" class="vtab" data-v="route">Маршрут</button>
   </div>
+  <span class="sub" id="counter"></span>
   <div class="seg" id="seg">
     <button type="button" data-m="map">Карта</button>
     <button type="button" data-m="list">Список</button>
-  </div>
-  <div class="tools">
-    <button onclick="fitJapan()">Вся Япония</button>
-    <button onclick="openTable()">Таблица</button>
-    <button onclick="window.print()">Печать</button>
   </div>
 </header>
 
@@ -252,7 +241,7 @@
   <aside>
     <div class="filters">
       <input id="q" type="search" placeholder="Поиск: храм, город, день…">
-      <div class="chips" id="chips"></div>
+      <button class="tblbtn" onclick="openTable()">Таблица дней и часов</button>
     </div>
     <div class="list" id="list"></div>
   </aside>
@@ -364,21 +353,32 @@ function renderList(filter){
   });
 }
 
-/* ---------- чипы-фильтры ---------- */
-const chipsEl = document.getElementById('chips');
-["O","S"].forEach(g=>{
-  const n = DATA.filter(d=>gOf(d)===g).length;
-  const b = document.createElement('div');
-  b.className = 'chip'; b.dataset.g = g;
-  b.innerHTML = '<span class="dot'+(g==='S'?' dia':'')+'" style="background:'+GRP[g].c+'"></span>'+GRP[g].t+' · '+n;
-  b.onclick = ()=>{
-    visible[g] = !visible[g];
-    b.classList.toggle('off', !visible[g]);
-    markers.forEach(({m,d})=>{ if(gOf(d)===g){ visible[g] ? m.addTo(map) : map.removeLayer(m); } });
-    renderList(document.getElementById('q').value);
-    updateCounter();
-  };
-  chipsEl.appendChild(b);
+/* ---------- панель слоёв на карте (переключение групп) ---------- */
+function toggleGroup(g, el){
+  visible[g] = !visible[g];
+  el.classList.toggle('off', !visible[g]);
+  markers.forEach(({m,d})=>{ if(gOf(d)===g){ visible[g] ? m.addTo(map) : map.removeLayer(m); } });
+  renderList(document.getElementById('q').value);
+  updateCounter();
+}
+const layerCtrl = L.control({position:'topright'});
+layerCtrl.onAdd = function(){
+  const d = L.DomUtil.create('div','mapctrl leaflet-control');
+  let h = '<div class="mtitle">Слои</div>';
+  ["O","S"].forEach(g=>{
+    const n = DATA.filter(x=>gOf(x)===g).length;
+    h += '<div class="chip" data-g="'+g+'"><span class="dot'+(g==='S'?' dia':'')+'" style="background:'+GRP[g].c+'"></span>'+GRP[g].t+' · '+n+'</div>';
+  });
+  h += '<button class="fitbtn" type="button">Вся Япония</button>';
+  d.innerHTML = h;
+  L.DomEvent.disableClickPropagation(d);
+  return d;
+};
+layerCtrl.addTo(map);
+document.querySelector('.mapctrl').addEventListener('click', function(e){
+  const c = e.target.closest('.chip');
+  if(c){ toggleGroup(c.dataset.g, c); return; }
+  if(e.target.closest('.fitbtn')) fitJapan();
 });
 
 function updateCounter(){
@@ -407,11 +407,11 @@ function openTable(){
 
 /* ---------- вкладка «Маршрут» ---------- */
 function renderRoute(){
-  let h = '<div class="rhead"><h2>'+esc(ROUTE.title)+' <span class="kji">東京 → 大阪</span></h2>'+
+  let h = '<div class="rhead"><h2>'+esc(ROUTE.title)+'</h2>'+
     '<div class="rnote">'+esc(ROUTE.note)+'</div>'+
     '<div class="rhint">Нажмите на подчёркнутое название места — карта откроется и покажет его. ✝ — православные святыни.</div></div>';
   ROUTE.days.forEach(day=>{
-    h += '<article class="rday"><header><span class="rnum">第'+day.n+'日</span><div><h3>'+esc(day.title)+'</h3><div class="rcity">'+esc(day.city)+' <span class="kji">'+esc(day.kanji||"")+'</span></div></div></header><ol>';
+    h += '<article class="rday"><header><span class="rnum">День '+day.n+'</span><div><h3>'+esc(day.title)+'</h3><div class="rcity">'+esc(day.city)+'</div></div></header><ol>';
     day.stops.forEach(s=>{
       h += '<li'+(s.opt?' class="opt"':'')+'><span class="ric">'+s.i+'</span><span class="rbody">';
       h += s.r ? '<a class="rstop" href="#" data-ref="'+esc(s.r)+'">'+esc(s.t)+'</a>'
