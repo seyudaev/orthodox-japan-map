@@ -48,9 +48,19 @@
   .tblbtn:hover{border-color:var(--gold);background:#faf5e9}
   .mapctrl{
     background:rgba(255,253,247,.97);border:1px solid var(--line);border-top:3px solid var(--red);
-    border-radius:10px;padding:9px;box-shadow:0 2px 10px rgba(30,20,5,.16);min-width:178px
+    border-radius:10px;box-shadow:0 2px 10px rgba(30,20,5,.16)
   }
-  .mapctrl .mtitle{font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:#9a7b40;margin:1px 2px 7px}
+  .mapctrl .mhead{
+    display:flex;align-items:center;gap:8px;width:100%;padding:8px 13px;border:0;
+    background:transparent;cursor:pointer;font-family:inherit;font-size:12.4px;color:var(--ink)
+  }
+  .mapctrl .mhead:hover{color:var(--red)}
+  .mapctrl .mdots{display:flex;gap:3px;align-items:center}
+  .mapctrl .mdots i{width:8px;height:8px;border-radius:50%;display:block;opacity:.3}
+  .mapctrl .mdots i.on{opacity:1}
+  .mapctrl .mbody{display:none;padding:0 9px 9px}
+  .mapctrl.open .mbody{display:block}
+  .mapctrl.open .mhead{border-bottom:1px dashed #e6dcc4;padding-bottom:7px}
   .mapctrl .chip{margin:0 0 6px}
   .mapctrl .fitbtn{
     margin-top:2px;width:100%;border:1px solid var(--line);background:#fff;border-radius:8px;
@@ -245,7 +255,7 @@
     .sub{display:none}
     .vtabs{flex:1 1 auto}
     .vtab{flex:1;padding:8px 10px}
-    .mapctrl{min-width:150px}
+    .mapctrl .mhead{font-size:12px;padding:7px 11px}
     .wrap{flex-direction:column}
     .seg{display:inline-flex}
     aside{width:100%;min-width:0;flex:1 1 auto;max-height:none;border-right:0;border-bottom:1px solid var(--line)}
@@ -408,6 +418,8 @@ function renderList(filter){
 function toggleGroup(g, el){
   visible[g] = !visible[g];
   el.classList.toggle('off', !visible[g]);
+  const dot = document.querySelector('.mapctrl .mdots i[data-g="'+g+'"]');
+  if(dot) dot.classList.toggle('on', visible[g]);
   markers.forEach(({m,d})=>{ if(gOf(d)===g){ visible[g] ? m.addTo(map) : map.removeLayer(m); } });
   renderList(document.getElementById('q').value);
   updateCounter();
@@ -415,21 +427,35 @@ function toggleGroup(g, el){
 const layerCtrl = L.control({position:'topright'});
 layerCtrl.onAdd = function(){
   const d = L.DomUtil.create('div','mapctrl leaflet-control');
-  let h = '<div class="mtitle">Слои</div>';
+  let h = '<button class="mhead" type="button"><span class="mdots">'
+        + '<i data-g="O" class="on" style="background:'+GRP.O.c+'"></i>'
+        + '<i data-g="S" class="on" style="background:'+GRP.S.c+'"></i>'
+        + '</span>Слои</button>';
+  h += '<div class="mbody">';
   ["O","S"].forEach(g=>{
     const n = DATA.filter(x=>gOf(x)===g).length;
     h += '<div class="chip" data-g="'+g+'"><span class="dot'+(g==='S'?' dia':'')+'" style="background:'+GRP[g].c+'"></span>'+GRP[g].t+' · '+n+'</div>';
   });
   h += '<button class="fitbtn" type="button">Вся Япония</button>';
+  h += '</div>';
   d.innerHTML = h;
   L.DomEvent.disableClickPropagation(d);
   return d;
 };
 layerCtrl.addTo(map);
+document.querySelector('.mapctrl .mhead').addEventListener('click', function(e){
+  e.stopPropagation();
+  document.querySelector('.mapctrl').classList.toggle('open');
+});
 document.querySelector('.mapctrl').addEventListener('click', function(e){
+  if(e.target.closest('.mhead')) return;
   const c = e.target.closest('.chip');
   if(c){ toggleGroup(c.dataset.g, c); return; }
   if(e.target.closest('.fitbtn')) fitJapan();
+});
+map.on('click', function(){
+  const mc = document.querySelector('.mapctrl');
+  if(mc && mc.classList.contains('open')) mc.classList.remove('open');
 });
 
 function updateCounter(){
@@ -460,7 +486,7 @@ function openTable(){
 function renderRoute(){
   let h = '<div class="rhead"><h2>'+esc(ROUTE.title)+'</h2>'+
     '<div class="rnote">'+esc(ROUTE.note)+'</div>'+
-    '<div class="rhint">Нажмите на подчёркнутое название места — карта откроется и покажет его. ✝ — православные святыни.</div></div>';
+    '<div class="rhint">Нажмите на подчёркнутое название — откроется страница места (фото, часы, цена); оттуда одним нажатием — «Показать на карте». ✝ — православные святыни.</div></div>';
   ROUTE.days.forEach(day=>{
     h += '<article class="rday"><header><span class="rnum">День '+day.n+'</span><div><h3>'+esc(day.title)+'</h3><div class="rcity">'+esc(day.city)+'</div></div></header><ol>';
     day.stops.forEach(s=>{
@@ -484,12 +510,7 @@ document.getElementById('routeview').addEventListener('click', function(e){
   e.preventDefault();
   const idx = DATA.findIndex(d=>d.name===a.dataset.ref);
   if(idx < 0) return;
-  showView('map');
-  if(document.body.classList.contains('m-list')) setMode('map');
-  setTimeout(()=>{
-    map.setView([DATA[idx].lat, DATA[idx].lon], 14);
-    markers[idx].m.openPopup();
-  }, 170);
+  location.hash = "#/"+idx;
 });
 
 /* ---------- страница объекта ---------- */
