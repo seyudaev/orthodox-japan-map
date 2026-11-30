@@ -9,7 +9,14 @@
   "v": true,
   "kind": "church",
   "lat": 35.698055,
-  "lon": 139.765045
+  "lon": 139.765045,
+  "desc": "Кафедральный собор Японской Православной Церкви, известный как Николайдо. Заложен свт. Николаем (Касаткиным); белое здание в византийском стиле с шатровой колокольней — одно из самых узнаваемых зданий Токио рубежа XIX–XX веков, почти не пострадавшее в Великом землетрясении 1923 года. Внутри — дубовый иконостас, фрески и могила основателя японского православия находится рядом, на кладбище Янака.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:Holy Resurrection Cathedral, Tokyo, North view 20190422 1.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Holy_Resurrection_Cathedral%2C_Tokyo%2C_North_view_20190422_1.jpg/960px-Holy_Resurrection_Cathedral%2C_Tokyo%2C_North_view_20190422_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AHoly_Resurrection_Cathedral%2C_Tokyo%2C_North_view_20190422_1.jpg"
+  }
  },
  {
   "name": "Кафедральный собор Пресвятой Троицы (Токио)",
@@ -21,7 +28,14 @@
   "v": true,
   "kind": "church",
   "lat": 35.697155,
-  "lon": 139.608902
+  "lon": 139.608902,
+  "desc": "Собор Святой Троицы в тихом жилом квартале Миямаэ района Сугинами — «Яматэ». Приход ведёт историю с 1880-х годов; современный храм стоит среди деревьев, и колокольный звон здесь слышен на всю округу. По воскресеньям — Литургия, по четвергам — приходская беседа.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:Yamate-Orthodox-Church.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Yamate-Orthodox-Church.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "p": "https://commons.wikimedia.org/wiki/File%3AYamate-Orthodox-Church.jpg"
+  }
  },
  {
   "name": "Церковь святителя Николая Чудотворца (Токио)",
@@ -33,7 +47,10 @@
   "v": false,
   "kind": "church",
   "lat": 35.729557,
-  "lon": 139.748398
+  "lon": 139.748398,
+  "desc": "Домовой храм святителя Николая в Хонкомагомэ, при резиденции духовенства в Токио. Небольшая община; службы совершаются по расписанию подворья — обычно по воскресеньям и праздникам, точные дни лучше уточнять по телефону.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Храм святого Александра Невского (Токио)",
@@ -45,7 +62,10 @@
   "v": false,
   "kind": "church",
   "lat": 35.629002,
-  "lon": 139.700089
+  "lon": 139.700089,
+  "desc": "Храм святого благоверного князя Александра Невского в районе Мэгуро, на юге Токио. Приход связан с русским подворьем; богослужения — по его расписанию, как правило по воскресеньям.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Церковь Рождества Христова (Такасаки)",
@@ -57,7 +77,14 @@
   "v": true,
   "kind": "church",
   "lat": 36.353767,
-  "lon": 138.995514
+  "lon": 138.995514,
+  "desc": "Приход Рождества Христова в Такасаки — один из старейших в префектуре Гумма, где православие укоренилось среди шелководов ещё в XIX веке. Небольшой храм в центре города; Литургия — во 2-е и 4-е воскресенье месяца.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:Takasakiseikyoukai.JPG",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/7/73/Takasakiseikyoukai.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "p": "https://commons.wikimedia.org/wiki/File%3ATakasakiseikyoukai.JPG"
+  }
  },
  {
   "name": "Храм апостолов Петра и Павла (Канума)",
@@ -69,7 +96,14 @@
   "v": true,
   "kind": "church",
   "lat": 36.569138,
-  "lon": 139.744965
+  "lon": 139.744965,
+  "desc": "Небольшой приход апостолов Петра и Павла в городке Канума (префектура Тотиги), среди садовых питомников. Литургию совершает приезжающий священник — раз в месяц, в 4-е воскресенье.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:鹿沼正教会1.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/%E9%B9%BF%E6%B2%BC%E6%AD%A3%E6%95%99%E4%BC%9A1.jpg/960px-%E9%B9%BF%E6%B2%BC%E6%AD%A3%E6%95%99%E4%BC%9A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3A%E9%B9%BF%E6%B2%BC%E6%AD%A3%E6%95%99%E4%BC%9A1.jpg"
+  }
  },
  {
   "name": "Церковь апостола Павла (Сиросато)",
@@ -81,7 +115,10 @@
   "v": true,
   "kind": "church",
   "lat": 36.49366,
-  "lon": 140.371948
+  "lon": 140.371948,
+  "desc": "Приход апостола Павла в сельской местности префектуры Ибараки. Община маленькая; богослужения совершаются по договорённости с Йокогамским приходом — о дне службы справляйтесь по телефону.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Храм Преображения Господня (Судзени)",
@@ -93,7 +130,14 @@
   "v": true,
   "kind": "church",
   "lat": 34.97308,
-  "lon": 138.934738
+  "lon": 138.934738,
+  "desc": "Приход Преображения Господня в Судзэндзи — старинном курортном городке горячих источников на полуострове Идзу. Церквушка стоит среди лесистых холмов; Литургия — во 2-е воскресенье месяца.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:Shuzenji Orthodox Church.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Shuzenji_Orthodox_Church.JPG/960px-Shuzenji_Orthodox_Church.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AShuzenji_Orthodox_Church.JPG"
+  }
  },
  {
   "name": "Храм Благовещения Пресвятой Богородицы (Миямаэ)",
@@ -105,7 +149,10 @@
   "v": true,
   "kind": "church",
   "lat": 35.672039,
-  "lon": 140.544373
+  "lon": 140.544373,
+  "desc": "Приход Благовещения в посёлке Соса на тихом побережье префектуры Тиба, среди рисовых полей. Литургия — в 3-е воскресенье месяца; храм известен своей общиной, хранящей традиции с начала XX века.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Храм святителя Николая Чудотворца (Маэбаси)",
@@ -117,7 +164,14 @@
   "v": false,
   "kind": "church",
   "lat": 36.392456,
-  "lon": 139.065308
+  "lon": 139.065308,
+  "desc": "Приход святителя Николая в Маэбаси, административном центре префектуры Гумма. Воскресная Литургия — еженедельно; точное расписание публикуется на сайте прихода.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:Maebashi Orthodox Church.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Maebashi_Orthodox_Church.JPG/960px-Maebashi_Orthodox_Church.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AMaebashi_Orthodox_Church.JPG"
+  }
  },
  {
   "name": "Свято-Покровский храм (Иокогама)",
@@ -129,7 +183,14 @@
   "v": false,
   "kind": "church",
   "lat": 35.475708,
-  "lon": 139.617935
+  "lon": 139.617935,
+  "desc": "Свято-Покровский храм в Иокогаме — один из старейших приходов региона Канто, в историческом холмистом квартале Яматэ. По субботам — всенощное бдение, по воскресеньям — Литургия; рядом знаменитое Иностранное кладбище и консульский квартал XIX века.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:Yokohama Orthodox Church.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Yokohama_Orthodox_Church.JPG/960px-Yokohama_Orthodox_Church.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AYokohama_Orthodox_Church.JPG"
+  }
  },
  {
   "name": "Храм Преображения Господня (Умагашира)",
@@ -141,7 +202,10 @@
   "v": true,
   "kind": "church",
   "lat": 36.735657,
-  "lon": 140.170273
+  "lon": 140.170273,
+  "desc": "Приход Преображения в деревушке Умагасира на реке Ои (префектура Сидзуока) — среди чайных плантаций и гор. Литургия — в 3-е воскресенье месяца, накануне вечером — всенощное.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Церковь Сошествия Святого Духа (Одавара)",
@@ -153,7 +217,10 @@
   "v": true,
   "kind": "church",
   "lat": 35.254013,
-  "lon": 139.163162
+  "lon": 139.163162,
+  "desc": "Приход Сошествия Святого Духа в Одаваре — замковом городе у подножия хребта Хаконэ. Богослужения — в 1-ю, 3-ю, 4-ю и 5-ю недели месяца; удобная остановка по пути из Токио на горячие источники.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Церковь Рождества Христова (Идзу)",
@@ -165,7 +232,10 @@
   "v": true,
   "kind": "church",
   "lat": 34.975098,
-  "lon": 138.954285
+  "lon": 138.954285,
+  "desc": "Приход Рождества Христова на полуострове Идзу. Община небольшая; раз в месяц, во 2-ю субботу, совершается молебен.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Церковь апостола Иоанна Богослова (Тега)",
@@ -177,7 +247,10 @@
   "v": true,
   "kind": "church",
   "lat": 35.841534,
-  "lon": 140.079391
+  "lon": 140.079391,
+  "desc": "Приход апостола Иоанна Богослова в местечке Тега (префектура Ибараки). Литургия — в 3-ю субботу месяца; расписание может меняться — уточняйте заранее.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Церковь святого великомученика Пантелеимона Целителя (Сукава)",
@@ -189,7 +262,10 @@
   "v": true,
   "kind": "church",
   "lat": 36.701118,
-  "lon": 138.892609
+  "lon": 138.892609,
+  "desc": "Храм целителя Пантелеимона в горной деревне Сукава (префектура Гумма) — бывшая усадьба шелководов, ставшая церковью. Литургия — в 1-ю субботу месяца, летом в 6:30 утра, зимой в 7:00.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Храм Вознесения Господня (Асикага)",
@@ -201,7 +277,14 @@
   "v": true,
   "kind": "church",
   "lat": 36.340218,
-  "lon": 139.440353
+  "lon": 139.440353,
+  "desc": "Приход Вознесения Господня в Асикаге — старом центре шелководства к северу от Токио. Литургия — в 1-ю субботу месяца.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:足利正教会1.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/%E8%B6%B3%E5%88%A9%E6%AD%A3%E6%95%99%E4%BC%9A1.JPG/960px-%E8%B6%B3%E5%88%A9%E6%AD%A3%E6%95%99%E4%BC%9A1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3A%E8%B6%B3%E5%88%A9%E6%AD%A3%E6%95%99%E4%BC%9A1.JPG"
+  }
  },
  {
   "name": "Церковь равноапостольных Константина и Елены (Уцуномия)",
@@ -213,7 +296,10 @@
   "v": true,
   "kind": "church",
   "lat": 36.559658,
-  "lon": 139.87648
+  "lon": 139.87648,
+  "desc": "Приход равноапостольных Константина и Елены в Уцуномии. Службы совершаются раз в месяц, во 2-ю неделю: по нечётным месяцам — в субботу, по чётным — в воскресенье.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Храм Покрова Пресвятой Богородицы (Сидзуока)",
@@ -225,7 +311,10 @@
   "v": false,
   "kind": "church",
   "lat": 34.980457,
-  "lon": 138.401566
+  "lon": 138.401566,
+  "desc": "Приход Покрова Пресвятой Богородицы в Сидзуоке, у подножия Фудзи. Воскресная Литургия — еженедельно; расписание публикуется на сайте прихода.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Церковь Рождества Христова (Хамамацу)",
@@ -237,7 +326,10 @@
   "v": true,
   "kind": "church",
   "lat": 34.713074,
-  "lon": 137.720795
+  "lon": 137.720795,
+  "desc": "Приход Рождества Христова в Хамамацу — крупном промышленном городе на Токайдо. Литургия — в последнее воскресенье месяца.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Собор Благовещения Пресвятой Богородицы (Сэндай)",
@@ -249,7 +341,10 @@
   "v": false,
   "kind": "church",
   "lat": 38.2593,
-  "lon": 140.875885
+  "lon": 140.875885,
+  "desc": "Благовещенский собор в Сэндае — кафедральный храм Сендайской и Восточно-Японской епархии, объединяющей приходы Тохоку и Хоккайдо. Службы — по субботам (всенощное) и воскресеньям (Литургия); точный график на сайте прихода.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Церковь Благовещения Пресвятой Богородицы (Исиномаки)",
@@ -261,7 +356,14 @@
   "v": true,
   "kind": "church",
   "lat": 38.433914,
-  "lon": 141.309372
+  "lon": 141.309372,
+  "desc": "Приход Благовещения в портовом Исиномаки. Община пережила землетрясение и цунами 2011 года и осталась центром православной жизни на побережье; Литургия — в 1-ю и 3-ю неделю месяца.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:Ishinomaki-Saint John the Apostle Orthodox Church.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Ishinomaki-Saint_John_the_Apostle_Orthodox_Church.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "p": "https://commons.wikimedia.org/wiki/File%3AIshinomaki-Saint_John_the_Apostle_Orthodox_Church.jpg"
+  }
  },
  {
   "name": "Свято-Покровская церковь (Хигасимацусима)",
@@ -273,7 +375,10 @@
   "v": true,
   "kind": "church",
   "lat": 38.401283,
-  "lon": 141.118561
+  "lon": 141.118561,
+  "desc": "Небольшой приход в Хигасимацусиме, в зоне, восстановленной после цунами 2011 года. Богослужения — раз в месяц; священник приезжает из Исиномаки.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Храм Вознесения Господня (Хокуто)",
@@ -285,7 +390,10 @@
   "v": true,
   "kind": "church",
   "lat": 41.842045,
-  "lon": 140.636398
+  "lon": 140.636398,
+  "desc": "Приход Вознесения Господня в городе Хокуто на юге Хоккайдо, недалеко от Хакодатэ. Службы — во 2-ю субботу и воскресенье месяца.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Храм Рождества Христова (Томакомай)",
@@ -297,7 +405,10 @@
   "v": false,
   "kind": "church",
   "lat": 42.642708,
-  "lon": 141.58049
+  "lon": 141.58049,
+  "desc": "Приход Рождества Христова в Томакомае — промышленном порту на юге Хоккайдо. График богослужений — по расписанию прихода.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Церковь Благовещения Пресвятой Богородицы (Сяри)",
@@ -309,7 +420,14 @@
   "v": true,
   "kind": "church",
   "lat": 43.900776,
-  "lon": 144.619461
+  "lon": 144.619461,
+  "desc": "Приход Благовещения в посёлке Сяри у национального парка Сирэтоко — самого «медвежьего» угла Японии. Литургия — в 4-е воскресенье месяца.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:Annunciation-Shari-Orthodox-Church.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/0/01/Annunciation-Shari-Orthodox-Church.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "p": "https://commons.wikimedia.org/wiki/File%3AAnnunciation-Shari-Orthodox-Church.jpg"
+  }
  },
  {
   "name": "Храм Рождества Христова (Ошу)",
@@ -321,7 +439,10 @@
   "v": true,
   "kind": "church",
   "lat": 39.203392,
-  "lon": 141.189606
+  "lon": 141.189606,
+  "desc": "Приход Рождества Христова в городе Осю (префектура Иватэ), в историческом краю Эсаси. Литургия — в 5-е воскресенье месяца, иногда совершаются выездные службы.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Храм Вознесения Господня (Итиносэки)",
@@ -333,7 +454,14 @@
   "v": true,
   "kind": "church",
   "lat": 38.922295,
-  "lon": 141.120667
+  "lon": 141.120667,
+  "desc": "Приход Вознесения в Итиносэки — городке у скал Гэибайкэй на юге префектуры Иватэ. Службы — в 1-ю и 4-ю недели месяца.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:Ichinoseki orthodox church front.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Ichinoseki_orthodox_church_front.jpg/960px-Ichinoseki_orthodox_church_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AIchinoseki_orthodox_church_front.jpg"
+  }
  },
  {
   "name": "Православная церковь Христа Спасителя (Курихара)",
@@ -345,7 +473,10 @@
   "v": true,
   "kind": "church",
   "lat": 38.769035,
-  "lon": 141.140976
+  "lon": 141.140976,
+  "desc": "Небольшой приход Христа Спасителя в сельском краю Курихара (префектура Мияги). Раз в месяц — пятничное всенощное и субботняя Литургия.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Храм Иоанна Предтечи (Камиган)",
@@ -357,7 +488,10 @@
   "v": false,
   "kind": "church",
   "lat": 38.565754,
-  "lon": 140.857208
+  "lon": 140.857208,
+  "desc": "Приход Иоанна Предтечи в местечке Камиган; окормляется из Сэндая, расписание уточняйте по телефону.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Храм Преображения Господня (Курихара)",
@@ -369,7 +503,10 @@
   "v": true,
   "kind": "church",
   "lat": 38.660339,
-  "lon": 141.003647
+  "lon": 141.003647,
+  "desc": "Приход Преображения Господня в Курихаре. Службы — в 4-ю субботу и воскресенье месяца.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Храм святого пророка Исайи (Вакудани)",
@@ -381,7 +518,10 @@
   "v": true,
   "kind": "church",
   "lat": 38.542965,
-  "lon": 141.127655
+  "lon": 141.127655,
+  "desc": "Приход святого пророка Исайи в посёлке Вакудани (префектура Мияги). Службы — во 2-ю неделю месяца: суббота вечером, воскресенье утром.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Храм Преображения Господня (Саппоро)",
@@ -393,7 +533,14 @@
   "v": false,
   "kind": "church",
   "lat": 43.018841,
-  "lon": 141.403549
+  "lon": 141.403549,
+  "desc": "Храм Преображения Господня в Саппоро — главный приход Хоккайдо; купола видны среди городской застройки центра. По субботам — всенощное, по воскресеньям — Литургия; график на сайте прихода.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:Orthodox Church in Sapporo. 2008.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Orthodox_Church_in_Sapporo._2008.jpg/960px-Orthodox_Church_in_Sapporo._2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AOrthodox_Church_in_Sapporo._2008.jpg"
+  }
  },
  {
   "name": "Храм Сошествия Святого Духа (Кусиро)",
@@ -405,7 +552,14 @@
   "v": false,
   "kind": "church",
   "lat": 42.975567,
-  "lon": 144.387421
+  "lon": 144.387421,
+  "desc": "Приход Сошествия Святого Духа в Кусиро — порту на восточном Хоккайдо, среди туманов и журавлей. Службы — по месячному графику прихода.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:Kushiro-Orthodox-Church1.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Kushiro-Orthodox-Church1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "p": "https://commons.wikimedia.org/wiki/File%3AKushiro-Orthodox-Church1.jpg"
+  }
  },
  {
   "name": "Крестовоздвиженский храм (Мориока)",
@@ -417,7 +571,14 @@
   "v": false,
   "kind": "church",
   "lat": 39.719051,
-  "lon": 141.143188
+  "lon": 141.143188,
+  "desc": "Крестовоздвиженский храм в Мориоке, в центре префектуры Иватэ, — приход, где православная община живёт с конца XIX века. Службы — по субботам и воскресеньям.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:Morioka Orthodox Church - Oct 13, 2002.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Morioka_Orthodox_Church_-_Oct_13%2C_2002.jpg/960px-Morioka_Orthodox_Church_-_Oct_13%2C_2002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AMorioka_Orthodox_Church_-_Oct_13%2C_2002.jpg"
+  }
  },
  {
   "name": "Храм Воскресения Христова (Ямада)",
@@ -429,7 +590,10 @@
   "v": true,
   "kind": "church",
   "lat": 39.466923,
-  "lon": 141.950974
+  "lon": 141.950974,
+  "desc": "Приход Воскресения Христова в городке Ямада на побережье Санрику. Литургия — в 3-е воскресенье месяца, накануне вечером — всенощное.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Храм Воскресения Христова (Кесеннума)",
@@ -441,7 +605,10 @@
   "v": true,
   "kind": "church",
   "lat": 38.906315,
-  "lon": 141.569321
+  "lon": 141.569321,
+  "desc": "Приход Воскресения Христова в Кесеннуме — рыбацком порту, восстановленном после цунами 2011 года. Литургия — раз в месяц, по субботам, по графику.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Церковь Вознесения Господня (Офунато)",
@@ -453,7 +620,10 @@
   "v": true,
   "kind": "church",
   "lat": 39.087044,
-  "lon": 141.706909
+  "lon": 141.706909,
+  "desc": "Приход Вознесения в Офунато — порту на заливе Ряусу. Службы — во 2-ю неделю месяца.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Храм Введения во храм Пресвятой Богородицы (Сиракава)",
@@ -465,7 +635,14 @@
   "v": true,
   "kind": "church",
   "lat": 37.127251,
-  "lon": 140.211975
+  "lon": 140.211975,
+  "desc": "Приход Введения во храм Богородицы в Сиракаве (префектура Фукусима), у ворот исторического края Айдзу. Раз в месяц: суббота — всенощное, воскресенье — Литургия.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:Shirakawa Orthodox Church 01.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Shirakawa_Orthodox_Church_01.JPG/960px-Shirakawa_Orthodox_Church_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AShirakawa_Orthodox_Church_01.JPG"
+  }
  },
  {
   "name": "Храм Преображения Господня (Томе)",
@@ -477,7 +654,10 @@
   "v": false,
   "kind": "church",
   "lat": 38.687057,
-  "lon": 141.19635
+  "lon": 141.19635,
+  "desc": "Приход Преображения в городке Томэ (префектура Мияги); окормляется из Исиномаки — расписание уточняйте по телефону.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Храм Воскресения Христова (Хакодатэ)",
@@ -489,7 +669,14 @@
   "v": false,
   "kind": "church",
   "lat": 41.76302,
-  "lon": 140.711868
+  "lon": 140.711868,
+  "desc": "Воскресенский храм Хакодатэ — колыбель японского православия: именно сюда в 1861 году прибыл иерей Николай (Касаткин) и где была совершена первая православная служба на японской земле. Нынешнее бело-зелёное здание с синими куполами — символ города, возвышающийся над его холмами.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:Hakodate Orthodox Church 20120503-01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Hakodate_Orthodox_Church_20120503-01.jpg/960px-Hakodate_Orthodox_Church_20120503-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AHakodate_Orthodox_Church_20120503-01.jpg"
+  }
  },
  {
   "name": "Церковь Благовещения Пресвятой Богородицы (Отару)",
@@ -501,7 +688,10 @@
   "v": true,
   "kind": "church",
   "lat": 43.190346,
-  "lon": 140.989532
+  "lon": 140.989532,
+  "desc": "Приход Благовещения в Отару — старом портовом городе Хоккайдо с каналом и стеклянными складами. Службы — в 3-ю субботу и воскресенье месяца.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Церковь Успения Пресвятой Богородицы (Накасибэцу)",
@@ -513,7 +703,10 @@
   "v": true,
   "kind": "church",
   "lat": 43.646194,
-  "lon": 144.920303
+  "lon": 144.920303,
+  "desc": "Приход Успения в посёлке Накасибэцу на восточном Хоккайдо, среди молочных ферм. Литургия — во 2-е воскресенье месяца.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Благовещенская церковь (Одате)",
@@ -525,7 +718,14 @@
   "v": false,
   "kind": "church",
   "lat": 40.216785,
-  "lon": 140.615295
+  "lon": 140.615295,
+  "desc": "Приход Благовещения в Одатэ — городке охотоводов и мастеров акита-ину на севере Хонсю. График богослужений — по расписанию прихода.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:Hokuroku Orthodox Church.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Hokuroku_Orthodox_Church.jpg/960px-Hokuroku_Orthodox_Church.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AHokuroku_Orthodox_Church.jpg"
+  }
  },
  {
   "name": "Церковь святых Авраама и Сарры (Тоно)",
@@ -537,7 +737,10 @@
   "v": true,
   "kind": "church",
   "lat": 39.349422,
-  "lon": 141.56459
+  "lon": 141.56459,
+  "desc": "Приход святых Авраама и Сарры в Тоно — городке японских сказок и карликов-каппа (префектура Иватэ). Литургия — в 1-е воскресенье месяца.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Церковь апостола Иоанна Богослова (Курихара)",
@@ -549,7 +752,10 @@
   "v": true,
   "kind": "church",
   "lat": 38.810097,
-  "lon": 141.073059
+  "lon": 141.073059,
+  "desc": "Приход апостола Иоанна Богослова в Курихаре. Службы — в 3-ю субботу и воскресенье месяца.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Храм Благовещения Пресвятой Богородицы (Киото)",
@@ -561,7 +767,14 @@
   "v": true,
   "kind": "church",
   "lat": 35.010406,
-  "lon": 135.764084
+  "lon": 135.764084,
+  "desc": "Православный храм Благовещения в Киото, спрятанный в тихом квартале рядом с парком Окадзаки — в пяти минутах ходьбы от святилища Хэйан. Обина существует с начала XX века; воскресная Литургия — в 10 утра, исповедь с 9:20.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:Kyoto Annunciation Cathedral01s2000.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Kyoto_Annunciation_Cathedral01s2000.jpg/960px-Kyoto_Annunciation_Cathedral01s2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AKyoto_Annunciation_Cathedral01s2000.jpg"
+  }
  },
  {
   "name": "Церковь преподобного Иоанна Дамаскина (Ханда)",
@@ -573,7 +786,10 @@
   "v": false,
   "kind": "church",
   "lat": 34.911663,
-  "lon": 136.941315
+  "lon": 136.941315,
+  "desc": "Приход преподобного Иоанна Дамаскина в Ханде — городке пивоварен на полуострове Тита (префектура Айти); окормляется из Нагои.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Церковь Успения Пресвятой Богородицы (Кобе)",
@@ -585,7 +801,14 @@
   "v": false,
   "kind": "church",
   "lat": 34.699036,
-  "lon": 135.192017
+  "lon": 135.192017,
+  "desc": "Успенский храм в Кобе — один из старейших приходов западной Японии, в порту, куда с XIX века приходили русские корабли. Воскресная Литургия — еженедельно.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:Kobe Orthodox Church.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kobe_Orthodox_Church.JPG/960px-Kobe_Orthodox_Church.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AKobe_Orthodox_Church.JPG"
+  }
  },
  {
   "name": "Вакаямский православный приход (Киото)",
@@ -597,7 +820,10 @@
   "v": false,
   "kind": "church",
   "lat": 34.263584,
-  "lon": 135.232407
+  "lon": 135.232407,
+  "desc": "Небольшой приход в Вакаяме, у горячих источников и апельсиновых садов Кии; окормляется из Киото — расписание уточняйте.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Церковь святого апостола Иакова (Кагосима)",
@@ -609,7 +835,10 @@
   "v": false,
   "kind": "church",
   "lat": 31.59137,
-  "lon": 130.548019
+  "lon": 130.548019,
+  "desc": "Приход апостола Иакова в Кагосиме — на южной оконечности Кюсю, у вулкана Сакурадзима. График богослужений — по расписанию прихода.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Храм Богоявления (Нагоя)",
@@ -621,7 +850,14 @@
   "v": false,
   "kind": "church",
   "lat": 35.153004,
-  "lon": 136.924591
+  "lon": 136.924591,
+  "desc": "Храм Богоявления в Нагое — кафедральный приход региона Тюбу. Воскресная Литургия — еженедельно в 10 утра.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:130303 Orthodox Church in Nagoya.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/130303_Orthodox_Church_in_Nagoya.jpg/960px-130303_Orthodox_Church_in_Nagoya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3A130303_Orthodox_Church_in_Nagoya.jpg"
+  }
  },
  {
   "name": "Свято-Покровский храм (Осака)",
@@ -633,7 +869,14 @@
   "v": false,
   "kind": "church",
   "lat": 34.766266,
-  "lon": 135.511414
+  "lon": 135.511414,
+  "desc": "Свято-Покровский храм в Осаке — главный приход крупнейшего города западной Японии. Воскресная Литургия — в 10 утра; расписание на сайте прихода.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:Osaka Orthodox Church 01.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Osaka_Orthodox_Church_01.JPG/960px-Osaka_Orthodox_Church_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AOsaka_Orthodox_Church_01.JPG"
+  }
  },
  {
   "name": "Храм Сошествия Святого Духа (Токусима)",
@@ -645,7 +888,10 @@
   "v": false,
   "kind": "church",
   "lat": 34.04343,
-  "lon": 134.563889
+  "lon": 134.563889,
+  "desc": "Приход Сошествия Святого Духа в Токусиме, на острове Сикоку, — община с более чем вековой историей индиго-крашеного края Ава. График — по расписанию прихода.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Церковь Покрова Пресвятой Богородицы (Хитоёси)",
@@ -657,7 +903,10 @@
   "v": true,
   "kind": "church",
   "lat": 32.217297,
-  "lon": 130.769058
+  "lon": 130.769058,
+  "desc": "Приход Покрова в Хитоёси — курортном городке на реке Кума (Кюсю), у самых больших порогов Японии. Литургия — в 3-е и 5-е воскресенье месяца.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Храм святого апостола Матфея (Тоёхаси)",
@@ -669,7 +918,14 @@
   "v": false,
   "kind": "church",
   "lat": 34.768059,
-  "lon": 137.394653
+  "lon": 137.394653,
+  "desc": "Приход апостола Матфея в Тоёхаси (префектура Айти), у замка Ёсида. График богослужений — по расписанию прихода.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": {
+   "t": "File:Toyohashi Orthodox Church (2024.10.10).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Toyohashi_Orthodox_Church_%282024.10.10%29.jpg/960px-Toyohashi_Orthodox_Church_%282024.10.10%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AToyohashi_Orthodox_Church_%282024.10.10%29.jpg"
+  }
  },
  {
   "name": "Православная церковь Христа Спасителя в Янаибара (Курасики)",
@@ -681,7 +937,10 @@
   "v": false,
   "kind": "church",
   "lat": 34.61422,
-  "lon": 133.722015
+  "lon": 133.722015,
+  "desc": "Небольшой приход Христа Спасителя в местечке Янаибара префектуры Окаяма; окормляется из Токусимы.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Православная миссия Кумамото при Фукуокском православном храме (Кумамото)",
@@ -693,7 +952,10 @@
   "v": true,
   "kind": "church",
   "lat": 32.803028,
-  "lon": 130.719116
+  "lon": 130.719116,
+  "desc": "Миссия Кумамото при Фукуокском приходе, у подножия замка Кумамото. Литургия — во 2-е воскресенье месяца; расписание может меняться.",
+  "price": "Вход свободный (пожертвования)",
+  "photo": null
  },
  {
   "name": "Сэнсо-дзи и улица Накамисэ (Асакуса)",
@@ -705,7 +967,14 @@
   "sched": "Территория — круглосуточно; главный зал 6:00–17:00 (зима с 6:30). Вход свободный",
   "v": true,
   "lat": 35.7134032,
-  "lon": 139.7955265
+  "lon": 139.7955265,
+  "desc": "Старейший храм Токио (основан в 628 году) и его сердце — квартал Асакуса. Через «Ворота Грома» Каминаримон с гигантским красным фонарём идёт торговая улица Накамисэ с сувенирами и сладостями, за ней — главный зал и пятиэтажная пагода. Вечером, когда туристы уходят, храм подсвечен и почти пуст.",
+  "price": "Бесплатно (территория — круглосуточно)",
+  "photo": {
+   "t": "File:2024-10-20 Tokyo, Sensō-ji 1.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2024-10-20_Tokyo%2C_Sens%C5%8D-ji_1.jpg/960px-2024-10-20_Tokyo%2C_Sens%C5%8D-ji_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3A2024-10-20_Tokyo%2C_Sens%C5%8D-ji_1.jpg"
+  }
  },
  {
   "name": "Район Акихабара",
@@ -717,7 +986,14 @@
   "sched": "Район — круглосуточно; магазины обычно ~10:00–20:00",
   "v": true,
   "lat": 35.698406,
-  "lon": 139.770889
+  "lon": 139.770889,
+  "desc": "«Электрический город» и столица аниме-культуры: многоэтажные магазины электроники, мандзи-рынки, аркады, тематические кафе и гигантские рекламные экраны над перекрёстком у станции.",
+  "price": "Бесплатно (магазины ~10:00–20:00)",
+  "photo": {
+   "t": "File:Akiba denkigai.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Akiba_denkigai.jpg/960px-Akiba_denkigai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AAkiba_denkigai.jpg"
+  }
  },
  {
   "name": "Храм Мэйдзи",
@@ -729,7 +1005,14 @@
   "sched": "Ежедневно от рассвета до заката (~5:00–18:00). Вход свободный; сад ирисов — июнь",
   "v": true,
   "lat": 35.6748417,
-  "lon": 139.6996266
+  "lon": 139.6996266,
+  "desc": "Синтоистское святилище в честь императора Мэйдзи и императрицы Сёкэн (1920), спрятанное в рукотворном лесу из сотен тысяч деревьев посреди мегаполиса. По дороге от вокзала Харадзюку — огромные деревянные ворота тории; в июне цветёт сад ирисов.",
+  "price": "Бесплатно",
+  "photo": {
+   "t": "File:Meiji-jingū 512.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Meiji-jing%C5%AB_512.jpg/960px-Meiji-jing%C5%AB_512.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AMeiji-jing%C5%AB_512.jpg"
+  }
  },
  {
   "name": "Парк Ёёги",
@@ -741,7 +1024,14 @@
   "sched": "Круглосуточно",
   "v": true,
   "lat": 35.6714052,
-  "lon": 139.6951716
+  "lon": 139.6951716,
+  "desc": "Один из главных парков Токио, примыкающий к святилищу Мэйдзи: газоны, гинкго-аллеи, уличные музыканты и косплей по воскресеньям — место, где Токио отдыхает.",
+  "price": "Бесплатно (круглосуточно)",
+  "photo": {
+   "t": "File:Covid-19 prevention anti-hanami fencing at Yoyogi Park 8.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Covid-19_prevention_anti-hanami_fencing_at_Yoyogi_Park_8.jpg/960px-Covid-19_prevention_anti-hanami_fencing_at_Yoyogi_Park_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3ACovid-19_prevention_anti-hanami_fencing_at_Yoyogi_Park_8.jpg"
+  }
  },
  {
   "name": "Shibuya Sky",
@@ -753,7 +1043,14 @@
   "sched": "Обычно 10:00–22:30 (вход до ~21:20). Билеты заранее онлайн, продажа за ~4 недели",
   "v": true,
   "lat": 35.6583792,
-  "lon": 139.7022161
+  "lon": 139.7022161,
+  "desc": "Открытая смотровая площадка на крыше небоскрёба Shibuya Scramble Square (229 м) — вид на весь Токио: от Фудзи до Tokyo Skytree. Лучшее время — на закате, билет берут заранее, места на закат раскупают за недели.",
+  "price": "≈¥2200–2600",
+  "photo": {
+   "t": "File:SHIBUYA SCRAMBLE SQUARE East Tower.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/SHIBUYA_SCRAMBLE_SQUARE_East_Tower.jpg/960px-SHIBUYA_SCRAMBLE_SQUARE_East_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3ASHIBUYA_SCRAMBLE_SQUARE_East_Tower.jpg"
+  }
  },
  {
   "name": "Перекрёсток Сибуя и статуя Хатико",
@@ -765,7 +1062,14 @@
   "sched": "Круглосуточно; самое живое вечером",
   "v": true,
   "lat": 35.6581677,
-  "lon": 139.7002967
+  "lon": 139.7002967,
+  "desc": "Знаменитый «скрамбл» — самый людный перекрёсток мира, где разом встречаются до трёх тысяч человек под экранами небоскрёбов. У выхода Hachikō стоит бронзовый пёс Хатико, ждавший хозяина у станции девять лет.",
+  "price": "Бесплатно (лучше вечером)",
+  "photo": {
+   "t": "File:Shibuya Crossing, Aerial.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Shibuya_Crossing%2C_Aerial.jpg/960px-Shibuya_Crossing%2C_Aerial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AShibuya_Crossing%2C_Aerial.jpg"
+  }
  },
  {
   "name": "teamLab Borderless (Азабудай)",
@@ -777,7 +1081,14 @@
   "sched": "Сеансы ~9:00–22:00 по календарю; покупать билеты заранее",
   "v": true,
   "lat": 35.6614747,
-  "lon": 139.7408267
+  "lon": 139.7408267,
+  "desc": "Цифровой музей без границ: светопотоки, водопады из пикселей и комнаты, где цветы распускаются в ответ на прикосновение. Экспозиция «живёт» и никогда не повторяется; идите вне выходных и покупайте билет заранее.",
+  "price": "≈¥3300–3800",
+  "photo": {
+   "t": "File:TeamLab Borderless, Odaiba, Tokyo, Japan (49070633351).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/TeamLab_Borderless%2C_Odaiba%2C_Tokyo%2C_Japan_%2849070633351%29.jpg/960px-TeamLab_Borderless%2C_Odaiba%2C_Tokyo%2C_Japan_%2849070633351%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3ATeamLab_Borderless%2C_Odaiba%2C_Tokyo%2C_Japan_%2849070633351%29.jpg"
+  }
  },
  {
   "name": "Зоопарк Уэно",
@@ -789,7 +1100,14 @@
   "sched": "9:30–17:00 (вход до 16:00); понедельник — закрыт",
   "v": true,
   "lat": 35.7153426,
-  "lon": 139.768896
+  "lon": 139.768896,
+  "desc": "Старейший зоопарк Японии (1882) в парке Уэно: большие панды — главные звёзды, но есть и гориллы, и японские макаки, и пагода Синобадзу на фоне.",
+  "price": "≈¥600 (вход до 16:00)",
+  "photo": {
+   "t": "File:\"Pelican\" Island on Shinobazu pond, Ueno Zoo.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%22Pelican%22_Island_on_Shinobazu_pond%2C_Ueno_Zoo.jpg/960px-%22Pelican%22_Island_on_Shinobazu_pond%2C_Ueno_Zoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3A%22Pelican%22_Island_on_Shinobazu_pond%2C_Ueno_Zoo.jpg"
+  }
  },
  {
   "name": "Рынок Цукидзи (внешний)",
@@ -801,7 +1119,14 @@
   "sched": "Лавки ~5:00–14:00; лучше к 8:00–9:00; многие закрыты в воскресенье",
   "v": true,
   "lat": 35.6653884,
-  "lon": 139.7704732
+  "lon": 139.7704732,
+  "desc": "Внешний рынок легендарного рыбного Цукидзи: тесные ряды с тунцом, тамагояки на палочках, устричные и чайные лавки. Идти к 8–9 утра — к обеду лучшие прилавки уже пустеют.",
+  "price": "Бесплатно (еда — по аппетиту)",
+  "photo": {
+   "t": "File:August 2007 Tsukiji fish market 14.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/August_2007_Tsukiji_fish_market_14.jpg/960px-August_2007_Tsukiji_fish_market_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AAugust_2007_Tsukiji_fish_market_14.jpg"
+  }
  },
  {
   "name": "Одайба (статуя Свободы, набережная)",
@@ -813,7 +1138,14 @@
   "sched": "Район и парк — круглосуточно",
   "v": true,
   "lat": 35.631084,
-  "lon": 139.7773535
+  "lon": 139.7773535,
+  "desc": "Искусственный остров в заливе Токио: уменьшенная копия статуи Свободы на фоне моста Rainbow Bridge, колесо обозрения и закатные виды на skyline города.",
+  "price": "Бесплатно",
+  "photo": {
+   "t": "File:お台場海浜公園 - panoramio.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%E3%81%8A%E5%8F%B0%E5%A0%B4%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92_-_panoramio.jpg/960px-%E3%81%8A%E5%8F%B0%E5%A0%B4%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3A%E3%81%8A%E5%8F%B0%E5%A0%B4%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92_-_panoramio.jpg"
+  }
  },
  {
   "name": "Храм Готокудзи («счастливые коты»)",
@@ -825,7 +1157,14 @@
   "sched": "Территория ~6:00–17:00. «Кошачий поезд» линии Setagaya (Сангэндзяя → Миянодзака) — проверить расписание",
   "v": true,
   "lat": 35.6535429,
-  "lon": 139.6468507
+  "lon": 139.6468507,
+  "desc": "Буддийский храм Сингон, где, по легенде, кот манэки-нэко привёл сёгуна Ии Наотаку под защиту во время грозы. В зале — тысячи фигурок белых котов с поднятой лапой; свою оставляют или увозят на удачу.",
+  "price": "Бесплатно (фигурки — от ~¥500)",
+  "photo": {
+   "t": "File:Gotoku-ji Temple @ Setagaya (13796787194).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Gotoku-ji_Temple_%40_Setagaya_%2813796787194%29.jpg/960px-Gotoku-ji_Temple_%40_Setagaya_%2813796787194%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AGotoku-ji_Temple_%40_Setagaya_%2813796787194%29.jpg"
+  }
  },
  {
   "name": "Центр предотвращения катастроф Honjo",
@@ -837,7 +1176,14 @@
   "sched": "9:00–17:00; бесплатно; программа ~90 минут, по сеансам — записываться на сайте",
   "v": true,
   "lat": 35.7053902,
-  "lon": 139.8161958
+  "lon": 139.8161958,
+  "desc": "Учебный центр Токийского пожарного управления: симулятор землетрясения 7-балльного, задымлённый лабиринт и практика CPR. Самый полезный «аттракцион» Токио — и совершенно бесплатный.",
+  "price": "Бесплатно (по сеансам ~90 минут)",
+  "photo": {
+   "t": "File:Honjo Fire Station 2013-02-10.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Honjo_Fire_Station_2013-02-10.JPG/960px-Honjo_Fire_Station_2013-02-10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AHonjo_Fire_Station_2013-02-10.JPG"
+  }
  },
  {
   "name": "Tokyo Metropolitan Government Building (смотровая)",
@@ -849,7 +1195,14 @@
   "sched": "Смотровые площадки: ~9:30–23:00 (бывают перерывы, сезонные изменения — уточнять). Вход свободный",
   "v": true,
   "lat": 35.689629,
-  "lon": 139.691772
+  "lon": 139.691772,
+  "desc": "Здание столичного правительства в Синдзюку (архитектор Кэндзо Тангэ) с двумя бесплатными смотровыми на 202 м. Сэкономьте ¥2000 Shibuya Sky — или зацените панораму до заката и идите дальше.",
+  "price": "Бесплатно",
+  "photo": {
+   "t": "File:TokyoMetropolitanGovernmentOffice.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/TokyoMetropolitanGovernmentOffice.jpg/960px-TokyoMetropolitanGovernmentOffice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3ATokyoMetropolitanGovernmentOffice.jpg"
+  }
  },
  {
   "name": "teamLab Planets (Тоёсу)",
@@ -861,7 +1214,14 @@
   "sched": "Сеансы ~9:00–22:00 по календарю; билеты заранее",
   "v": true,
   "lat": 35.6533,
-  "lon": 139.7922
+  "lon": 139.7922,
+  "desc": "Второй музей teamLab в Токио: идут босиком по воде и зеркалам, среди светящихся медуз и бесконечных клеверных полей. В отличие от Borderless — компактнее и интимнее; на некоторых экспозициях можно промочить ноги.",
+  "price": "≈¥3200–3800",
+  "photo": {
+   "t": "File:Teamlab toyosu.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Teamlab_toyosu.jpg/960px-Teamlab_toyosu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3ATeamlab_toyosu.jpg"
+  }
  },
  {
   "name": "Warner Bros. Studio Tour «Гарри Поттер»",
@@ -873,7 +1233,14 @@
   "sched": "~9:30–19:00 по календарю; билеты заранее",
   "v": true,
   "lat": 35.7265,
-  "lon": 139.6473
+  "lon": 139.6473,
+  "desc": "Крупнейший в мире тур по декорациям фильмов о Гарри Поттере на месте старого парка Toshimaen: Большой зал, Диагон-аллея, гигантский макет Хогвартса и бюстик-механика в действии. Билеты — строго заранее.",
+  "price": "≈¥6300",
+  "photo": {
+   "t": "File:Warner Bros. Studio Tour Tokyo - The Making of Harry Potter (53407718091).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Warner_Bros._Studio_Tour_Tokyo_-_The_Making_of_Harry_Potter_%2853407718091%29.jpg/960px-Warner_Bros._Studio_Tour_Tokyo_-_The_Making_of_Harry_Potter_%2853407718091%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AWarner_Bros._Studio_Tour_Tokyo_-_The_Making_of_Harry_Potter_%2853407718091%29.jpg"
+  }
  },
  {
   "name": "Замок Фусими (парк Момояма)",
@@ -885,7 +1252,14 @@
   "sched": "Парк — круглосуточно; внутрь новодела вход закрыт",
   "v": true,
   "lat": 34.9394021,
-  "lon": 135.7779528
+  "lon": 135.7779528,
+  "desc": "Нынешний белый донжон — бетонная реплика 1964 года на месте замка Тоётоми Хидэёси (1594), прикрывавшего Киото с юга. Внутрь не пускают, но парк с сакурами и видом на город приятен, а рядом — винодельни Фусими.",
+  "price": "Бесплатно (только парк)",
+  "photo": {
+   "t": "File:Fushimi momoyaja jyou 02.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Fushimi_momoyaja_jyou_02.jpg/960px-Fushimi_momoyaja_jyou_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AFushimi_momoyaja_jyou_02.jpg"
+  }
  },
  {
   "name": "Святилище Фусими-Инари",
@@ -897,7 +1271,14 @@
   "sched": "Круглосуточно; вход свободный. Идти рано утром — после 9:00 толпы",
   "v": true,
   "lat": 34.9675192,
-  "lon": 135.7797101
+  "lon": 135.7797101,
+  "desc": "Головной храм богини урожая Инари с десятью тысячами алых ворот тории, уходящих в лесистую гору. Открыто круглосуточно и бесплатно; поднимитесь хотя бы до вида на Киото — а к 7 утра можно пройти ворота в одиночестве.",
+  "price": "Бесплатно",
+  "photo": {
+   "t": "File:Fushimi Inari-taisha, Kyoto, 20240818 1343 4411.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Fushimi_Inari-taisha%2C_Kyoto%2C_20240818_1343_4411.jpg/960px-Fushimi_Inari-taisha%2C_Kyoto%2C_20240818_1343_4411.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AFushimi_Inari-taisha%2C_Kyoto%2C_20240818_1343_4411.jpg"
+  }
  },
  {
   "name": "Императорский дворец Киото",
@@ -909,7 +1290,14 @@
   "sched": "Парк — круглосуточно; дворец ~9:00–17:00 (зима до 16:30), экскурсии по записи на sankan.kunaicho.go.jp",
   "v": true,
   "lat": 35.0252635,
-  "lon": 135.7623445
+  "lon": 135.7623445,
+  "desc": "Резиденция императоров до переезда столицы в Токио (1868): пустынные площади, парадные ворота и сады внутри огромного парка Киото-Гёэн. В сам дворец — по экскурсии с записью.",
+  "price": "Парк — бесплатно; дворец — экскурсии по записи",
+  "photo": {
+   "t": "File:Imperial Throne of Shishinden in Kyoto Imperial Palace.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Imperial_Throne_of_Shishinden_in_Kyoto_Imperial_Palace.jpg/960px-Imperial_Throne_of_Shishinden_in_Kyoto_Imperial_Palace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AImperial_Throne_of_Shishinden_in_Kyoto_Imperial_Palace.jpg"
+  }
  },
  {
   "name": "Храм Хэйан (Хэйан-дзингу)",
@@ -921,7 +1309,14 @@
   "sched": "Территория 6:00–18:00; сад 8:30–17:30 (платный, ~¥600)",
   "v": true,
   "lat": 35.0160683,
-  "lon": 135.7828961
+  "lon": 135.7828961,
+  "desc": "Синтоистское святилище (1895) в честь 1100-летия Киото, с гигантскими воротами тории через весь квартал. Позади главного зала — один из красивейших садов города: пруды, мосты и ирисы в начале лета.",
+  "price": "Территория — бесплатно; сад ≈¥600",
+  "photo": {
+   "t": "File:Heian Shrine Garden, Kyoto, Japan, 20240820 0946 4928.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Heian_Shrine_Garden%2C_Kyoto%2C_Japan%2C_20240820_0946_4928.jpg/960px-Heian_Shrine_Garden%2C_Kyoto%2C_Japan%2C_20240820_0946_4928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AHeian_Shrine_Garden%2C_Kyoto%2C_Japan%2C_20240820_0946_4928.jpg"
+  }
  },
  {
   "name": "Святилище Окадзаки (кролики)",
@@ -933,7 +1328,14 @@
   "sched": "Территория — круглосуточно; «храм кроликов» — тотэмы у входа и внутри",
   "v": true,
   "lat": 35.0173284,
-  "lon": 135.7889307
+  "lon": 135.7889307,
+  "desc": "Маленькое святилище у канала Окадзаки, где живут духи-посланники — кролики: каменные и глиняные зайцы сидят по всей территории, а у входа — пара чёрных кроличьих тотемов. Тихо, камерно и очень «киотск».",
+  "price": "Бесплатно",
+  "photo": {
+   "t": "File:Auspicious Rabbit Figurines at Okazaki Shrine.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Auspicious_Rabbit_Figurines_at_Okazaki_Shrine.jpg/960px-Auspicious_Rabbit_Figurines_at_Okazaki_Shrine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AAuspicious_Rabbit_Figurines_at_Okazaki_Shrine.jpg"
+  }
  },
  {
   "name": "Киёмидзу-дэра",
@@ -945,7 +1347,14 @@
   "sched": "6:00–18:00 (лето до 18:30); вход ~¥400",
   "v": true,
   "lat": 34.994303,
-  "lon": 135.7844389
+  "lon": 135.7844389,
+  "desc": "Храм «чистой воды» (778) на деревянных сваях над обрывом — самый знаменитый вид Киото с пагодой и черепичными крышами Хигасиямы. Внизу — улочки Сансэн-дзака и Нинэн-дзака с чайными домиками.",
+  "price": "≈¥400 (с 6:00 утра)",
+  "photo": {
+   "t": "File:Four ladies wearing a yukata in front of the North Gate of Kiyomizu-dera temple Kyoto Japan.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Four_ladies_wearing_a_yukata_in_front_of_the_North_Gate_of_Kiyomizu-dera_temple_Kyoto_Japan.jpg/960px-Four_ladies_wearing_a_yukata_in_front_of_the_North_Gate_of_Kiyomizu-dera_temple_Kyoto_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AFour_ladies_wearing_a_yukata_in_front_of_the_North_Gate_of_Kiyomizu-dera_temple_Kyoto_Japan.jpg"
+  }
  },
  {
   "name": "Кинкаку-дзи (Золотой павильон)",
@@ -957,7 +1366,14 @@
   "sched": "9:00–17:00; вход ~¥500",
   "v": true,
   "lat": 35.0395293,
-  "lon": 135.7295373
+  "lon": 135.7295373,
+  "desc": "Золотой павильон (1397) — зал реликвий, покрытый настоящим золотым листом, отражается в пруду Кёкоти. Восстановлен после поджога 1950 года; один из самых узнаваемых образов Японии.",
+  "price": "≈¥500",
+  "photo": {
+   "t": "File:Kinkaku-ji in November 2016 -02.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Kinkaku-ji_in_November_2016_-02.jpg/960px-Kinkaku-ji_in_November_2016_-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AKinkaku-ji_in_November_2016_-02.jpg"
+  }
  },
  {
   "name": "Рёан-дзи (сад камней)",
@@ -969,7 +1385,14 @@
   "sched": "8:00–17:00 (дек–фев с 8:30 до 16:30); вход ~¥600",
   "v": true,
   "lat": 35.033463,
-  "lon": 135.7180884
+  "lon": 135.7180884,
+  "desc": "Дзенский храм школы Мёдосин с самым знаменитым сухим садом Японии: 15 камней на белом гравии, но с любой точки видно только 14. Сидите, пока не поймёте — или просто отдыхайте.",
+  "price": "≈¥600",
+  "photo": {
+   "t": "File:Kare-sansui zen garden, Ryōan-ji, Kyoto 20190416 1.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Kare-sansui_zen_garden%2C_Ry%C5%8Dan-ji%2C_Kyoto_20190416_1.jpg/960px-Kare-sansui_zen_garden%2C_Ry%C5%8Dan-ji%2C_Kyoto_20190416_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AKare-sansui_zen_garden%2C_Ry%C5%8Dan-ji%2C_Kyoto_20190416_1.jpg"
+  }
  },
  {
   "name": "Храм Адашино Нэнбуцу-дзи",
@@ -981,7 +1404,14 @@
   "sched": "9:00–17:00 (зима до 16:30); вход ~¥500",
   "v": true,
   "lat": 35.026916,
-  "lon": 135.664627
+  "lon": 135.664627,
+  "desc": "Храм в западной Арасияме у кладбища из восьми тысяч каменных будд — безымянных усопших, собранных со всей округи. Каждое изваяние носит тканевый нагрудник; в конце лета их подсвечивают тысячами свечей.",
+  "price": "≈¥500",
+  "photo": {
+   "t": "File:Adashino-nenbutsuji (化野念仏寺), Sagano, Kyoto, Japan.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Adashino-nenbutsuji_%28%E5%8C%96%E9%87%8E%E5%BF%B5%E4%BB%8F%E5%AF%BA%29%2C_Sagano%2C_Kyoto%2C_Japan.jpg/960px-Adashino-nenbutsuji_%28%E5%8C%96%E9%87%8E%E5%BF%B5%E4%BB%8F%E5%AF%BA%29%2C_Sagano%2C_Kyoto%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AAdashino-nenbutsuji_%28%E5%8C%96%E9%87%8E%E5%BF%B5%E4%BB%8F%E5%AF%BA%29%2C_Sagano%2C_Kyoto%2C_Japan.jpg"
+  }
  },
  {
   "name": "Храм Гио-Дзи",
@@ -993,7 +1423,14 @@
   "sched": "9:00–17:00; вход ~¥300",
   "v": true,
   "lat": 35.0235169,
-  "lon": 135.6668006
+  "lon": 135.6668006,
+  "desc": "Крошечный храм у бамбуковой рощи, где по легенде завершила дни танцовщица Гио, отвергнутая влюблённым в неё воином из «Повести о доме Тайра». Знаменит мшистым садом и клёнами осенью.",
+  "price": "≈¥300",
+  "photo": {
+   "t": "File:Giouji.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Giouji.JPG/960px-Giouji.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AGiouji.JPG"
+  }
  },
  {
   "name": "Бамбуковый лес Арасияма",
@@ -1005,7 +1442,14 @@
   "sched": "Круглосуточно; идти до 8:00, пока нет толп",
   "v": true,
   "lat": 35.0198987,
-  "lon": 135.6725242
+  "lon": 135.6725242,
+  "desc": "Дорога между высокими зарослями бамбука в Арасияме — зелёный коридор, шелестящий над головой. Приходите к 7–8 утра: потом здесь не пройти от толп и рикш.",
+  "price": "Бесплатно (круглосуточно)",
+  "photo": {
+   "t": "File:2021 Sagano Bamboo forest in Arashiyama, Kyoto, Japan.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2021_Sagano_Bamboo_forest_in_Arashiyama%2C_Kyoto%2C_Japan.jpg/960px-2021_Sagano_Bamboo_forest_in_Arashiyama%2C_Kyoto%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3A2021_Sagano_Bamboo_forest_in_Arashiyama%2C_Kyoto%2C_Japan.jpg"
+  }
  },
  {
   "name": "«Лес кимоно» (станция Randen Арасияма)",
@@ -1017,7 +1461,14 @@
   "sched": "Круглосуточно; столбы с кимоно-тканью вдоль платформы",
   "v": true,
   "lat": 35.0093,
-  "lon": 135.6768
+  "lon": 135.6768,
+  "desc": "Аллея из десятков столбов, обёрнутых тканями с классическими кимоно-узорами, у трамвайной станции Randen. Работы дизайнеров Nishijin — текстильная жемчужина среди обычных станций.",
+  "price": "Бесплатно",
+  "photo": {
+   "t": "File:京福嵐山駅嵐電界隈館.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/%E4%BA%AC%E7%A6%8F%E5%B5%90%E5%B1%B1%E9%A7%85%E5%B5%90%E9%9B%BB%E7%95%8C%E9%9A%88%E9%A4%A8.JPG/960px-%E4%BA%AC%E7%A6%8F%E5%B5%90%E5%B1%B1%E9%A7%85%E5%B5%90%E9%9B%BB%E7%95%8C%E9%9A%88%E9%A4%A8.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3A%E4%BA%AC%E7%A6%8F%E5%B5%90%E5%B1%B1%E9%A7%85%E5%B5%90%E9%9B%BB%E7%95%8C%E9%9A%88%E9%A4%A8.JPG"
+  }
  },
  {
   "name": "Замок Нидзё",
@@ -1029,7 +1480,14 @@
   "sched": "8:45–16:00 (вход; двор до 17:00, зимой до 16:00). Закрыт по вторникам в дек, янв, июл–сент; вход ~¥1300",
   "v": true,
   "lat": 35.0140076,
-  "lon": 135.7485369
+  "lon": 135.7485369,
+  "desc": "Резиденция сёгунов Токугава в Киото (1603): дворец Ниномару с «соловьиными» полами, скрипящими от шагов охраны, и росписями школы Кано; вокруг — сады и остатки пятиэтажной башни.",
+  "price": "≈¥1300 (вход до 16:00)",
+  "photo": {
+   "t": "File:Nijō Castle (Kyoto) Outer moat hdsr S5 01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Nij%C5%8D_Castle_%28Kyoto%29_Outer_moat_hdsr_S5_01.jpg/960px-Nij%C5%8D_Castle_%28Kyoto%29_Outer_moat_hdsr_S5_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3ANij%C5%8D_Castle_%28Kyoto%29_Outer_moat_hdsr_S5_01.jpg"
+  }
  },
  {
   "name": "Тодай-Дзи",
@@ -1041,7 +1499,14 @@
   "sched": "7:30–17:30 (апр–окт) / 8:00–17:00 (ноя–мар); зал Будды ~¥800",
   "v": true,
   "lat": 34.6882437,
-  "lon": 135.8397568
+  "lon": 135.8397568,
+  "desc": "Храм Великого Восточного солнца (752) с крупнейшим деревянным зданием мира — залом Большого Будды. Внутри — 15-метровая бронзовая статуя Дайбуцу; в колонне — дыра, пролезая через которую можно получить просветление застрахованно.",
+  "price": "Зал Будды ≈¥800",
+  "photo": {
+   "t": "File:Tōdai-ji hdsr IMG 3845.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/T%C5%8Ddai-ji_hdsr_IMG_3845.jpg/960px-T%C5%8Ddai-ji_hdsr_IMG_3845.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AT%C5%8Ddai-ji_hdsr_IMG_3845.jpg"
+  }
  },
  {
   "name": "Парк Нара (олени)",
@@ -1053,7 +1518,14 @@
   "sched": "Круглосуточно; крекеры для оленей ~¥200",
   "v": true,
   "lat": 34.6829008,
-  "lon": 135.8545975
+  "lon": 135.8545975,
+  "desc": "Легендарный парк в центре Нары, где более тысячи пятнистых оленей свободно бродят среди храмов и травы — по преданию, посланники бога Такэмикадзути. Крекеры для кормления продают повсюду, а олени вежливо кланяются.",
+  "price": "Бесплатно (крекеры ~¥200)",
+  "photo": {
+   "t": "File:20190121 Nara deer-1.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/20190121_Nara_deer-1.jpg/960px-20190121_Nara_deer-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3A20190121_Nara_deer-1.jpg"
+  }
  },
  {
   "name": "Улица Дотонбори",
@@ -1065,7 +1537,14 @@
   "sched": "Круглосуточно; вечером — неоновые вывески и толпы",
   "v": true,
   "lat": 34.6690306,
-  "lon": 135.5015715
+  "lon": 135.5015715,
+  "desc": "Главный неоновый променад Осаки вдоль канала: гигантский краб, бегущий Глико-мэн, такояки на каждом шагу и толпы до полуночи. Закуски здесь — вид спорта.",
+  "price": "Бесплатно (еда — по аппетиту)",
+  "photo": {
+   "t": "File:Canal Dōtonbori 道頓堀 - Flickr - uphillblok.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Canal_D%C5%8Dtonbori_%E9%81%93%E9%A0%93%E5%A0%80_-_Flickr_-_uphillblok.jpg/960px-Canal_D%C5%8Dtonbori_%E9%81%93%E9%A0%93%E5%A0%80_-_Flickr_-_uphillblok.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3ACanal_D%C5%8Dtonbori_%E9%81%93%E9%A0%93%E5%A0%80_-_Flickr_-_uphillblok.jpg"
+  }
  },
  {
   "name": "Рынок Куромон",
@@ -1077,7 +1556,14 @@
   "sched": "Лавки ~9:00–18:00; многие закрываются раньше",
   "v": true,
   "lat": 34.6666987,
-  "lon": 135.5070511
+  "lon": 135.5070511,
+  "desc": "«Кухня Осаки»: 600 метров крытого рынка с тунцом, вагю на шампурах, устрицами и клубникой в стаканчиках. Обед здесь — лучший способ понять, почему Осаку зовут «кухней Японии».",
+  "price": "Бесплатно (еда — по аппетиту)",
+  "photo": {
+   "t": "File:Kuromon-ichiba in 201408.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Kuromon-ichiba_in_201408.JPG/960px-Kuromon-ichiba_in_201408.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AKuromon-ichiba_in_201408.JPG"
+  }
  },
  {
   "name": "Замок Осаки",
@@ -1089,7 +1575,14 @@
   "sched": "Парк — круглосуточно; замок 9:00–17:00 (вход до 16:30), ~¥600",
   "v": true,
   "lat": 34.6871828,
-  "lon": 135.5253958
+  "lon": 135.5253958,
+  "desc": "Замок Тоётоми Хидэёси (1583) на каменном холме посреди парта: бело-золотой донжон с лифтом внутри и музей самураев. Весной парк — одно из главных ханами-мест страны.",
+  "price": "Парк — бесплатно; замок ≈¥600",
+  "photo": {
+   "t": "File:Osaka Castle, Keep tower, South view 20190415 1.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Osaka_Castle%2C_Keep_tower%2C_South_view_20190415_1.jpg/960px-Osaka_Castle%2C_Keep_tower%2C_South_view_20190415_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AOsaka_Castle%2C_Keep_tower%2C_South_view_20190415_1.jpg"
+  }
  },
  {
   "name": "Музей истории Осаки",
@@ -1101,7 +1594,14 @@
   "sched": "9:30–17:00 (вход до 16:30); вторник — закрыт",
   "v": true,
   "lat": 34.6826183,
-  "lon": 135.5208131
+  "lon": 135.5208131,
+  "desc": "Музей напротив замка Осаки: десять веков городской истории — от макета средневекового Нанивы до точной реконструкции старой улицы Сэнути. С верхних этажей — вид на замок.",
+  "price": "≈¥600 (вт — закрыт)",
+  "photo": {
+   "t": "File:140923 Osaka Museum of History Osaka Japan02s3.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/140923_Osaka_Museum_of_History_Osaka_Japan02s3.jpg/960px-140923_Osaka_Museum_of_History_Osaka_Japan02s3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3A140923_Osaka_Museum_of_History_Osaka_Japan02s3.jpg"
+  }
  },
  {
   "name": "Universal Studios Japan",
@@ -1113,7 +1613,14 @@
   "sched": "По календарю, обычно ~9:00–21:00; билеты заранее; удобно их приложение",
   "v": true,
   "lat": 34.6656393,
-  "lon": 135.4324527
+  "lon": 135.4324527,
+  "desc": "Один из самых посещаемых парков аттракционов Азии: «Волшебный мир Гарри Поттера», Супер-Нинтендо-Мир, «Джуроссик-Парк» и хэллоуинский хоррор-найт. Приложение и Express-паспорт почти обязательны.",
+  "price": "От ≈¥8600 (билеты заранее)",
+  "photo": {
+   "t": "File:2 Chome Sakurajima, Konohana-ku, Ōsaka-shi, Ōsaka-fu 554-0031, Japan - panoramio - Jun Maegawa (2).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2_Chome_Sakurajima%2C_Konohana-ku%2C_%C5%8Csaka-shi%2C_%C5%8Csaka-fu_554-0031%2C_Japan_-_panoramio_-_Jun_Maegawa_%282%29.jpg/960px-2_Chome_Sakurajima%2C_Konohana-ku%2C_%C5%8Csaka-shi%2C_%C5%8Csaka-fu_554-0031%2C_Japan_-_panoramio_-_Jun_Maegawa_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3A2_Chome_Sakurajima%2C_Konohana-ku%2C_%C5%8Csaka-shi%2C_%C5%8Csaka-fu_554-0031%2C_Japan_-_panoramio_-_Jun_Maegawa_%282%29.jpg"
+  }
  },
  {
   "name": "teamLab Botanical Garden Osaka",
@@ -1125,7 +1632,14 @@
   "sched": "Вечерние сеансы (примерно с 19:00–19:30) по календарю; билет teamLab ~¥2200, покупать заранее",
   "v": true,
   "lat": 34.612347,
-  "lon": 135.5239592
+  "lon": 135.5239592,
+  "desc": "Ночной цифровой сад в ботаническом саду Нагаи: светящиеся сферы дышат среди деревьев, фонтан «пишет» светом, а яйца-обелиски меняют цвет от вашего прикосновения.",
+  "price": "≈¥2200 (билет заранее)",
+  "photo": {
+   "t": "File:Cherry blossoms (Somei Yoshino), Nagai Botanical Garden, April 2026 -1488.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Cherry_blossoms_%28Somei_Yoshino%29%2C_Nagai_Botanical_Garden%2C_April_2026_-1488.jpg/960px-Cherry_blossoms_%28Somei_Yoshino%29%2C_Nagai_Botanical_Garden%2C_April_2026_-1488.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3ACherry_blossoms_%28Somei_Yoshino%29%2C_Nagai_Botanical_Garden%2C_April_2026_-1488.jpg"
+  }
  },
  {
   "name": "Аквариум Каюкан",
@@ -1137,7 +1651,14 @@
   "sched": "10:00–20:00 (вход до 19:00; по календарю); приезжать не позднее 16:00",
   "v": true,
   "lat": 34.65516,
-  "lon": 135.4293909
+  "lon": 135.4293909,
+  "desc": "Один из крупнейших аквариумов мира в Осаке: 8-метровые китовые акулы в центральном резервуаре, вместе с манту и косяками сардин. Тихоокеанская экосистема от рифа до глубины.",
+  "price": "≈¥3000 (вход до 19:00)",
+  "photo": {
+   "t": "File:Entrance of Osaka Aquarium \"Kaiyukan\".jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Entrance_of_Osaka_Aquarium_%22Kaiyukan%22.jpg/960px-Entrance_of_Osaka_Aquarium_%22Kaiyukan%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AEntrance_of_Osaka_Aquarium_%22Kaiyukan%22.jpg"
+  }
  },
  {
   "name": "Abeno Harukas 300",
@@ -1149,7 +1670,14 @@
   "sched": "9:00–22:00 (вход до 21:00)",
   "v": true,
   "lat": 34.6457685,
-  "lon": 135.5140068
+  "lon": 135.5140068,
+  "desc": "Смотровая «Harukas 300» на 60-м этаже самого высокого небоскрёба Японии (300 м): стеклянная площадка с видом на залив Осаки и равнину Кансай до Рокко на горизонте.",
+  "price": "≈¥1800 (вход до 21:00)",
+  "photo": {
+   "t": "File:Azumaya and Abeno Harukas in the reflection at keitakuen, January 2024 - 6585.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Azumaya_and_Abeno_Harukas_in_the_reflection_at_keitakuen%2C_January_2024_-_6585.jpg/960px-Azumaya_and_Abeno_Harukas_in_the_reflection_at_keitakuen%2C_January_2024_-_6585.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AAzumaya_and_Abeno_Harukas_in_the_reflection_at_keitakuen%2C_January_2024_-_6585.jpg"
+  }
  },
  {
   "name": "Кладбище Окуно-ин (Коя-сан)",
@@ -1161,7 +1689,14 @@
   "sched": "Территория — круглосуточно; посещать в светлое время. От Осаки ~2:30 (Nankai + фуникулёр)",
   "v": true,
   "lat": 34.21878,
-  "lon": 135.6053745
+  "lon": 135.6053745,
+  "desc": "Священное кладбище горы Коя среди кедров: 200 000 надгробий вдоль двухкилометровой аллеи к мавзолею Кобо Дайси — основателя эзотерического буддизма Сингон. Мох, каменные фонари и могилы от сёгунов до корпораций; идти лучше днём — атмосферно и не страшно.",
+  "price": "Бесплатно (2:30 от Осаки)",
+  "photo": {
+   "t": "File:Choishi Path - Okunoin Cemetery - Koyasan - Japan - 18 (47949824357).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Choishi_Path_-_Okunoin_Cemetery_-_Koyasan_-_Japan_-_18_%2847949824357%29.jpg/960px-Choishi_Path_-_Okunoin_Cemetery_-_Koyasan_-_Japan_-_18_%2847949824357%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AChoishi_Path_-_Okunoin_Cemetery_-_Koyasan_-_Japan_-_18_%2847949824357%29.jpg"
+  }
  },
  {
   "name": "Пагода Тюрэйто (Арокурасака)",
@@ -1173,7 +1708,14 @@
   "sched": "Парк — круглосуточно; ~400 ступеней вверх (~20–30 мин); классический вид на Фудзи с пагодой",
   "v": true,
   "lat": 35.5004871,
-  "lon": 138.80082
+  "lon": 138.80082,
+  "desc": "Пятиэтажная пагода 1963 года на холме Аракура у Фудзиямы — тот самый кадр с «открытки Японии»: пагода, сакура весной и Фудзи в идеальной раме. 400 ступеней вверх.",
+  "price": "Бесплатно (~400 ступеней)",
+  "photo": {
+   "t": "File:Arakurayama Sengen Park 04.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Arakurayama_Sengen_Park_04.jpg/960px-Arakurayama_Sengen_Park_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AArakurayama_Sengen_Park_04.jpg"
+  }
  },
  {
   "name": "Лес Аокигахара",
@@ -1185,7 +1727,14 @@
   "sched": "Ходить только по маркированным тропам; пещеры льда и ветра — платно; не сходить с маршрутов",
   "v": true,
   "lat": 35.452828,
-  "lon": 138.649635
+  "lon": 138.649635,
+  "desc": "Мрачноватый лавовый лес у северо-западного подножия Фудзи: 30 км² искорёженных извержением 864 года деревьев и мшистых пола-пещер. Ходите по маркированным тропам к пещерам льда и ветра; это место просит уважения, а не острых ощущений.",
+  "price": "Бесплатно (пещеры ≈¥300–500)",
+  "photo": {
+   "t": "File:038 Mount Fuji and Aokigahara forest (Japan) at sunrise Photo by Giles Laurent.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/038_Mount_Fuji_and_Aokigahara_forest_%28Japan%29_at_sunrise_Photo_by_Giles_Laurent.jpg/960px-038_Mount_Fuji_and_Aokigahara_forest_%28Japan%29_at_sunrise_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3A038_Mount_Fuji_and_Aokigahara_forest_%28Japan%29_at_sunrise_Photo_by_Giles_Laurent.jpg"
+  }
  },
  {
   "name": "Фудзикавагутико (виды на Фудзи)",
@@ -1197,7 +1746,14 @@
   "sched": "Круглосуточно; канатная дорога, онсэны, виды на Фудзи; рёканы «Fuji view» у станции",
   "v": true,
   "lat": 35.5130603,
-  "lon": 138.7448243
+  "lon": 138.7448243,
+  "desc": "Город у северного берега озера Кавагути — самый удобный плацдарм у Фудзи: канатная дорога на панораму, горячие источники с «видом на гору» и уличные онсэны для ног. Ночью — отражение Фудзи в воде.",
+  "price": "Бесплатно (канатная дорога ≈¥900)",
+  "photo": {
+   "t": "File:Mt Kachi Kachi Ropeway.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Mt_Kachi_Kachi_Ropeway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "p": "https://commons.wikimedia.org/wiki/File%3AMt_Kachi_Kachi_Ropeway.jpg"
+  }
  },
  {
   "name": "Могила свт. Николая Японского (кладбище Янака)",
@@ -1209,7 +1765,14 @@
   "sched": "Кладбище открыто ежедневно, вход свободный (ворота ~6:00–17:00, официально не публикуется)\nУправление: 8:30–17:30 (приём документов до 16:30)\n29.12–03.01 — управление закрыто\nПаннихида на могиле служится в годовщину преставления (3/16 февраля) — уточнять в Воскресенском соборе",
   "lat": 35.7242,
   "lon": 139.769,
-  "v": true
+  "v": true,
+  "desc": "Могила святителя Николая (Касаткина, 1836–1912), просветителя Японии, на токийском кладбище Янака. Надгробие с восьмиконечным крестом стоит у главной аллеи; японские православные приходят сюда помолиться, особенно в годовщину преставления — 3/16 февраля. Само кладбище — «парковый» квартал Токио с сакурой, где похоронены деятели эпохи Мэйдзи и последний сёгун Токугава Ёсинобу.",
+  "price": "Бесплатно (кладбище открыто ежедневно)",
+  "photo": {
+   "t": "File:Yanaka 20130326 155108.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Yanaka_20130326_155108.jpg/960px-Yanaka_20130326_155108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AYanaka_20130326_155108.jpg"
+  }
  },
  {
   "name": "Иностранное кладбище (Йокогама)",
@@ -1221,6 +1784,13 @@
   "sched": "Обычно закрыто; открытые дни (Open House):\nсб, вс и праздники 12:00–16:00 (фев–июль и сент–дек, кроме дождливых дней)\nВход — пожертвование ~500 йен\nМузей при входе: 9:00–17:00, вход бесплатный, пн и вт — закрыто",
   "lat": 35.439687,
   "lon": 139.65192,
-  "v": true
+  "v": true,
+  "desc": "Иностранное кладбище Йокогамы существует с 1854 года, когда порт открылся для мира: здесь могилы моряков «черных кораблей» Коммодора Перри, дипломатов, купцов и миссионеров десятков стран. Надгробия XIX века стоят среди пышной зелени на холме Яматэ, между консульским кварталом и парком «Холм гавани». Открыто для посещения в дни «Open House» — с экскурсионным буклетом по маршруту.",
+  "price": "Пожертвование ~500 ¥ в дни открытых дверей; музей при входе — бесплатно",
+  "photo": {
+   "t": "File:The Yokohama Foreign General Cemetery.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/The_Yokohama_Foreign_General_Cemetery.jpg/960px-The_Yokohama_Foreign_General_Cemetery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "p": "https://commons.wikimedia.org/wiki/File%3AThe_Yokohama_Foreign_General_Cemetery.jpg"
+  }
  }
 ]
